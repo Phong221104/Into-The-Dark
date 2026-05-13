@@ -1,0 +1,926 @@
+fileFormatVersion: 2
+guid: 594262af0cede8748a298da18cfd4248
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5039732647277541963
+    second: Human Crow Keeper-Dash_0
+  - first:
+      213: 1164746723299070939
+    second: Human Crow Keeper-Dash_1
+  - first:
+      213: 8310877032404940221
+    second: Human Crow Keeper-Dash_2
+  - first:
+      213: 8838678964729194429
+    second: Human Crow Keeper-Dash_3
+  - first:
+      213: -9033962232884971317
+    second: Human Crow Keeper-Dash_4
+  - first:
+      213: -5573235677675139399
+    second: Human Crow Keeper-Dash_5
+  - first:
+      213: -6792315890507851787
+    second: Human Crow Keeper-Dash_6
+  - first:
+      213: 4312155811251204572
+    second: Human Crow Keeper-Dash_7
+  - first:
+      213: -3188574977131715867
+    second: Human Crow Keeper-Dash_8
+  - first:
+      213: 6269326742486294241
+    second: Human Crow Keeper-Dash_9
+  - first:
+      213: 6074918709747080235
+    second: Human Crow Keeper-Dash_10
+  - first:
+      213: 2614086571971339826
+    second: Human Crow Keeper-Dash_11
+  - first:
+      213: 100573306780379253
+    second: Human Crow Keeper-Dash_12
+  - first:
+      213: -4300190606278191077
+    second: Human Crow Keeper-Dash_13
+  - first:
+      213: 4846198529200111463
+    second: Human Crow Keeper-Dash_14
+  - first:
+      213: -3456068385872036478
+    second: Human Crow Keeper-Dash_15
+  - first:
+      213: 2773471353709317599
+    second: Human Crow Keeper-Dash_16
+  - first:
+      213: -8447595349722678488
+    second: Human Crow Keeper-Dash_17
+  - first:
+      213: 5804993612034257408
+    second: Human Crow Keeper-Dash_18
+  - first:
+      213: -1214567881475235739
+    second: Human Crow Keeper-Dash_19
+  - first:
+      213: 6223227180364664131
+    second: Human Crow Keeper-Dash_20
+  - first:
+      213: 1312510436585524088
+    second: Human Crow Keeper-Dash_21
+  - first:
+      213: 4663462109352639451
+    second: Human Crow Keeper-Dash_22
+  - first:
+      213: 2612026370601166829
+    second: Human Crow Keeper-Dash_23
+  - first:
+      213: 120827466766594339
+    second: Human Crow Keeper-Dash_24
+  - first:
+      213: 2521484269685532204
+    second: Human Crow Keeper-Dash_25
+  - first:
+      213: -5745971040198675006
+    second: Human Crow Keeper-Dash_26
+  - first:
+      213: 1385230227278164281
+    second: Human Crow Keeper-Dash_27
+  - first:
+      213: 1168889141486263879
+    second: Human Crow Keeper-Dash_28
+  - first:
+      213: 6564453503649763786
+    second: Human Crow Keeper-Dash_29
+  - first:
+      213: -943679347267461066
+    second: Human Crow Keeper-Dash_30
+  - first:
+      213: -5279291928445571009
+    second: Human Crow Keeper-Dash_31
+  - first:
+      213: -510890735972917933
+    second: Human Crow Keeper-Dash_32
+  - first:
+      213: -3954875417169335183
+    second: Human Crow Keeper-Dash_33
+  - first:
+      213: -8631318211212447859
+    second: Human Crow Keeper-Dash_34
+  - first:
+      213: 8290881352553997567
+    second: Human Crow Keeper-Dash_35
+  - first:
+      213: 660790021440953452
+    second: Human Crow Keeper-Dash_36
+  - first:
+      213: 6314408517777956766
+    second: Human Crow Keeper-Dash_37
+  - first:
+      213: 8613935607089503545
+    second: Human Crow Keeper-Dash_38
+  - first:
+      213: 2246432807692326507
+    second: Human Crow Keeper-Dash_39
+  - first:
+      213: 6967484146093824189
+    second: Human Crow Keeper-Dash_40
+  - first:
+      213: -8057964908836819135
+    second: Human Crow Keeper-Dash_41
+  - first:
+      213: -4429105703434134977
+    second: Human Crow Keeper-Dash_42
+  - first:
+      213: -4370136912577205952
+    second: Human Crow Keeper-Dash_43
+  - first:
+      213: 4341757218326841440
+    second: Human Crow Keeper-Dash_44
+  - first:
+      213: 1884841453629151321
+    second: Human Crow Keeper-Dash_45
+  - first:
+      213: -636574510632789776
+    second: Human Crow Keeper-Dash_46
+  - first:
+      213: -6724716808335973600
+    second: Human Crow Keeper-Dash_47
+  - first:
+      213: -6890548787305708292
+    second: Human Crow Keeper-Dash_48
+  - first:
+      213: 867850614294954014
+    second: Human Crow Keeper-Dash_49
+  - first:
+      213: -6882651922797099807
+    second: Human Crow Keeper-Dash_50
+  - first:
+      213: -4602394507041037802
+    second: Human Crow Keeper-Dash_51
+  - first:
+      213: 6186377059167059461
+    second: Human Crow Keeper-Dash_52
+  - first:
+      213: -1546518251367964371
+    second: Human Crow Keeper-Dash_53
+  - first:
+      213: -5344807332328716024
+    second: Human Crow Keeper-Dash_54
+  - first:
+      213: 5198312403801233175
+    second: Human Crow Keeper-Dash_55
+  - first:
+      213: -342148766701100395
+    second: Human Crow Keeper-Dash_56
+  - first:
+      213: -7529847649859953532
+    second: Human Crow Keeper-Dash_57
+  - first:
+      213: 5861264340276200204
+    second: Human Crow Keeper-Dash_58
+  - first:
+      213: 8185532834247489628
+    second: Human Crow Keeper-Dash_59
+  - first:
+      213: 7723682681066277276
+    second: Human Crow Keeper-Dash_60
+  - first:
+      213: 5428617554106342418
+    second: Human Crow Keeper-Dash_61
+  - first:
+      213: -4545873250120816215
+    second: Human Crow Keeper-Dash_62
+  - first:
+      213: -2182651143977753658
+    second: Human Crow Keeper-Dash_63
+  - first:
+      213: -38095028110156343
+    second: Human Crow Keeper-Dash_64
+  - first:
+      213: 3348387548348742486
+    second: Human Crow Keeper-Dash_65
+  - first:
+      213: 963283294058618068
+    second: Human Crow Keeper-Dash_66
+  - first:
+      213: 6599032933937407967
+    second: Human Crow Keeper-Dash_67
+  - first:
+      213: -8587659176075216040
+    second: Human Crow Keeper-Dash_68
+  - first:
+      213: 2657211209633968100
+    second: Human Crow Keeper-Dash_69
+  - first:
+      213: -4208760780285389815
+    second: Human Crow Keeper-Dash_70
+  - first:
+      213: -8711252134532018693
+    second: Human Crow Keeper-Dash_71
+  - first:
+      213: 7517393613052548860
+    second: Human Crow Keeper-Dash_72
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b54514ebd54f0ab0800000000000000
+      internalID: -5039732647277541963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_1
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd39a8749f20a2010800000000000000
+      internalID: 1164746723299070939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_2
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5f278c0aa265370800000000000000
+      internalID: 8310877032404940221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_3
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7a66860bb49aa70800000000000000
+      internalID: 8838678964729194429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_4
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8b892963be0a280800000000000000
+      internalID: -9033962232884971317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_5
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bec3aeeda3e7a2b0800000000000000
+      internalID: -5573235677675139399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_6
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7d9005fa8dcb1a0800000000000000
+      internalID: -6792315890507851787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_7
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1b3c11ddad7db30800000000000000
+      internalID: 4312155811251204572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_8
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e26d5cb3f7efb3d0800000000000000
+      internalID: -3188574977131715867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_9
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee90cab47f110750800000000000000
+      internalID: 6269326742486294241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_10
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c59d551627e4450800000000000000
+      internalID: 6074918709747080235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_11
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236687e13e9174420800000000000000
+      internalID: 2614086571971339826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_12
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578e780c3ee456100800000000000000
+      internalID: 100573306780379253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_13
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18115e4d67a254c0800000000000000
+      internalID: -4300190606278191077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_14
+      rect:
+        serializedVersion: 2
+        x: 1876
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f3ef3d2e7214340800000000000000
+      internalID: 4846198529200111463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_15
+      rect:
+        serializedVersion: 2
+        x: 2010
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28db3a43d149900d0800000000000000
+      internalID: -3456068385872036478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_16
+      rect:
+        serializedVersion: 2
+        x: 2144
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fddc09070895d7620800000000000000
+      internalID: 2773471353709317599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_17
+      rect:
+        serializedVersion: 2
+        x: 2278
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82bb98569cc14ca80800000000000000
+      internalID: -8447595349722678488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_18
+      rect:
+        serializedVersion: 2
+        x: 2412
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 002b6b81fea7f8050800000000000000
+      internalID: 5804993612034257408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_19
+      rect:
+        serializedVersion: 2
+        x: 2546
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 560e11562fcf42fe0800000000000000
+      internalID: -1214567881475235739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_20
+      rect:
+        serializedVersion: 2
+        x: 2680
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d013206285d5650800000000000000
+      internalID: 6223227180364664131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_21
+      rect:
+        serializedVersion: 2
+        x: 2814
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b4ca0c949f63210800000000000000
+      internalID: 1312510436585524088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_22
+      rect:
+        serializedVersion: 2
+        x: 2948
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb35739412f7b040800000000000000
+      internalID: 4663462109352639451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_23
+      rect:
+        serializedVersion: 2
+        x: 3082
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7a2ab1528cf3420800000000000000
+      internalID: 2612026370601166829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human Crow Keeper-Dash_24
+      rect:
+        serializedVersion: 2
+        x: 3216
+        y: 0
+        width: 134
+        height: 92
+      alignment: 9
+      pivot: {x: 0.43, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 321bbbbd0f34da100800000000000000
+      internalID: 120827466766594339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9d3ac9bf81f9a8c48a06369027543d4d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":25.0,"y":1.0},"gridSpriteSize":{"x":134.0,"y":92.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.4300000071525574,"y":0.18000000715255738},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Human Crow Keeper-Dash_0: -5039732647277541963
+      Human Crow Keeper-Dash_1: 1164746723299070939
+      Human Crow Keeper-Dash_10: 6074918709747080235
+      Human Crow Keeper-Dash_11: 2614086571971339826
+      Human Crow Keeper-Dash_12: 100573306780379253
+      Human Crow Keeper-Dash_13: -4300190606278191077
+      Human Crow Keeper-Dash_14: 4846198529200111463
+      Human Crow Keeper-Dash_15: -3456068385872036478
+      Human Crow Keeper-Dash_16: 2773471353709317599
+      Human Crow Keeper-Dash_17: -8447595349722678488
+      Human Crow Keeper-Dash_18: 5804993612034257408
+      Human Crow Keeper-Dash_19: -1214567881475235739
+      Human Crow Keeper-Dash_2: 8310877032404940221
+      Human Crow Keeper-Dash_20: 6223227180364664131
+      Human Crow Keeper-Dash_21: 1312510436585524088
+      Human Crow Keeper-Dash_22: 4663462109352639451
+      Human Crow Keeper-Dash_23: 2612026370601166829
+      Human Crow Keeper-Dash_24: 120827466766594339
+      Human Crow Keeper-Dash_3: 8838678964729194429
+      Human Crow Keeper-Dash_4: -9033962232884971317
+      Human Crow Keeper-Dash_5: -5573235677675139399
+      Human Crow Keeper-Dash_6: -6792315890507851787
+      Human Crow Keeper-Dash_7: 4312155811251204572
+      Human Crow Keeper-Dash_8: -3188574977131715867
+      Human Crow Keeper-Dash_9: 6269326742486294241
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
